@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -40 1600 800" role="img" aria-label="Cipratan cokelat cair dengan cokelat batang Sandicious">
+  <defs>
+    <linearGradient id="ribbonDark" gradientUnits="userSpaceOnUse" x1="0" y1="150" x2="1600" y2="650">
+      <stop offset="0" stop-color="#3a1c0e"/>
+      <stop offset=".22" stop-color="#5e301a"/>
+      <stop offset=".4" stop-color="#2c1409"/>
+      <stop offset=".62" stop-color="#6a3a1f"/>
+      <stop offset=".82" stop-color="#3b1d0e"/>
+      <stop offset="1" stop-color="#5a2d16"/>
+    </linearGradient>
+    <linearGradient id="ribbonEdge" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#7c4728"/>
+      <stop offset=".45" stop-color="#4a2412"/>
+      <stop offset="1" stop-color="#2a1309"/>
+    </linearGradient>
+    <linearGradient id="ribbonMilk" gradientUnits="userSpaceOnUse" x1="0" y1="640" x2="1600" y2="480">
+      <stop offset="0" stop-color="#5a2f18"/>
+      <stop offset=".5" stop-color="#7d4a2a"/>
+      <stop offset="1" stop-color="#4a2512"/>
+    </linearGradient>
+    <radialGradient id="drop" cx=".35" cy=".3" r=".75">
+      <stop offset="0" stop-color="#b47a4e"/>
+      <stop offset=".35" stop-color="#6a3a1f"/>
+      <stop offset="1" stop-color="#2a1309"/>
+    </radialGradient>
+    <linearGradient id="square" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#74432a"/>
+      <stop offset=".5" stop-color="#4a2413"/>
+      <stop offset="1" stop-color="#2e160b"/>
+    </linearGradient>
+    <linearGradient id="squareTop" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#5e331c"/>
+      <stop offset="1" stop-color="#3b1d0f"/>
+    </linearGradient>
+    <linearGradient id="wrap" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f3e6cc"/>
+      <stop offset=".55" stop-color="#e0cba3"/>
+      <stop offset="1" stop-color="#c9ad7f"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#8f6a2e"/>
+      <stop offset=".5" stop-color="#d4b06a"/>
+      <stop offset="1" stop-color="#8f6a2e"/>
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-20%" width="120%" height="150%">
+      <feDropShadow dx="0" dy="22" stdDeviation="18" flood-color="#3b2214" flood-opacity=".25"/>
+    </filter>
+    <filter id="soft" x="-5%" y="-5%" width="110%" height="110%">
+      <feGaussianBlur stdDeviation="2.2"/>
+    </filter>
+    <path id="tear" d="M0,-1 C0.32,-0.35 0.5,0.1 0.5,0.4 A0.5,0.5 0 0 1 -0.5,0.4 C-0.5,0.1 -0.32,-0.35 0,-1Z"/>
+  </defs>
+
+  <!-- pita cokelat bawah (di belakang), membentang dari tepi ke tepi -->
+  <g filter="url(#shadow)">
+    <path fill="url(#ribbonMilk)" d="M-80 600 C300 700 700 722 1000 682 C1250 648 1450 562 1680 470 L1680 522 C1450 612 1250 692 1000 727 C700 768 300 748 -80 652 Z"/>
+    <path fill="none" stroke="#c48d61" stroke-width="4" stroke-linecap="round" opacity=".45" filter="url(#soft)" d="M-60 616 C300 714 700 734 1000 694 C1250 659 1450 574 1660 488"/>
+  </g>
+
+  <!-- pita cokelat kiri -->
+  <g filter="url(#shadow)">
+    <path fill="url(#ribbonDark)" d="M-60 430 C120 330 280 200 420 260 C540 310 560 470 740 470 L760 540 C560 560 500 380 420 330 C300 270 140 420 -60 520 Z"/>
+    <path fill="url(#ribbonEdge)" opacity=".55" d="M420 260 C540 310 560 470 740 470 L748 492 C560 500 520 340 420 290 C320 245 170 360 -60 470 L-60 430 C120 330 280 200 420 260 Z"/>
+    <path fill="none" stroke="#d9a274" stroke-width="6" stroke-linecap="round" opacity=".55" filter="url(#soft)" d="M-40 448 C130 352 280 228 412 276 C520 318 556 470 720 486"/>
+    <path fill="none" stroke="#f0c9a0" stroke-width="2" stroke-linecap="round" opacity=".6" d="M140 360 C240 290 330 250 410 272"/>
+  </g>
+
+  <!-- pita cokelat kanan -->
+  <g filter="url(#shadow)">
+    <path fill="url(#ribbonDark)" d="M820 470 C980 470 1060 260 1220 220 C1360 185 1480 120 1660 40 L1660 130 C1490 190 1380 250 1250 290 C1100 340 1020 550 840 545 Z"/>
+    <path fill="url(#ribbonEdge)" opacity=".5" d="M820 470 C980 470 1060 260 1220 220 C1360 185 1480 120 1660 40 L1660 70 C1480 150 1370 210 1232 248 C1080 290 1000 500 830 500 Z"/>
+    <path fill="none" stroke="#d9a274" stroke-width="6" stroke-linecap="round" opacity=".55" filter="url(#soft)" d="M840 492 C992 490 1070 282 1228 244 C1368 210 1490 146 1640 76"/>
+    <path fill="none" stroke="#f0c9a0" stroke-width="2" stroke-linecap="round" opacity=".6" d="M1260 236 C1360 210 1440 172 1540 124"/>
+  </g>
+
+
+  <!-- tetesan beterbangan -->
+  <g fill="url(#drop)">
+    <circle cx="300" cy="180" r="11"/>
+    <circle cx="560" cy="215" r="8"/>
+    <circle cx="470" cy="150" r="5"/>
+    <circle cx="975" cy="235" r="9"/>
+    <circle cx="1120" cy="170" r="6"/>
+    <circle cx="700" cy="330" r="7"/>
+    <circle cx="905" cy="350" r="10"/>
+    <circle cx="1420" cy="300" r="8"/>
+    <circle cx="1300" cy="120" r="5"/>
+    <circle cx="220" cy="560" r="6"/>
+    <circle cx="1480" cy="420" r="5"/>
+    <use href="#tear" transform="translate(380 190) rotate(-30) scale(8 14)"/>
+    <use href="#tear" transform="translate(1180 140) rotate(25) scale(7 13)"/>
+    <use href="#tear" transform="translate(850 300) rotate(5) scale(6 11)"/>
+  </g>
+</svg>
