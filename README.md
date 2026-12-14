@@ -4,6 +4,10 @@ Halaman promosi satu halaman untuk Sandicious, cokelat premium buatan tangan dar
 
 **Lihat halamannya: [sandicious.newwie2801.workers.dev](https://sandicious.newwie2801.workers.dev)**
 
+## Tangkapan layar
+
+![Bagian atas halaman promosi Sandicious](screenshots/halaman.jpg)
+
 ## Isi halaman
 
 - Pembuka "Melt Into Magic" dengan efek parallax
