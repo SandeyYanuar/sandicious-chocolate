@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sandicious — Melt Into Magic</title>
+  <meta name="description" content="Sandicious handcrafted premium chocolate. Order directly via WhatsApp.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Strip info -->
+  <div class="topbar">
+    <div class="container topbar__inner">
+      <p>Free Delivery Over Rp 300.000 <span>·</span> <em class="topbar__second">Handmade in Small Batches</em></p>
+      <ul>
+        <li><a href="#contact">Find a Store</a></li>
+        <li><a href="#story">Our Story</a></li>
+        <li><a href="#" data-wa>Order via WhatsApp</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="#top" class="logo" aria-label="Sandicious home">SANDICIOUS</a>
+
+      <nav class="nav" id="nav" aria-label="Main">
+        <ul>
+          <li><a href="#top">Home</a></li>
+          <li><a href="#products">New</a></li>
+          <li><a href="#products">Chocolates <span class="caret">▾</span></a></li>
+          <li><a href="#products">Gift Boxes <span class="caret">▾</span></a></li>
+          <li><a href="#story">Story</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header__icons">
+        <a href="#products" class="icon-btn" aria-label="Search">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
+        </a>
+        <a href="#" class="icon-btn" data-wa aria-label="Order via WhatsApp">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 8h14l-1.2 11.2a1 1 0 0 1-1 .8H7.2a1 1 0 0 1-1-.8L5 8z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>
+        </a>
+        <button class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false" aria-controls="nav">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero">
+      <span class="hero__side hero__side--left">Handcrafted · Since 2026</span>
+      <span class="hero__side hero__side--right">Scroll to explore</span>
+
+      <div class="hero__text" data-parallax="0.25">
+        <h1 class="hero__title">
+          <span class="line">Melt Into</span>
+          <span class="line">Magic</span>
+        </h1>
+        <p class="hero__sub">Silky single-origin chocolate, slow-crafted for moments worth savoring.</p>
+        <a href="#" class="btn btn--dark" data-wa>Order Now</a>
+      </div>
+
+      <div class="hero__visual" data-parallax="-0.08">
+        <div class="hero__splash">
+          <img src="assets/hero-ribbons.svg" alt="" aria-hidden="true" class="hero__ribbons">
+          <img src="assets/hero-chocolate.png" alt="Sandicious dark chocolate snapped in two, revealing its pistachio filling" class="hero__choco" width="1000" height="614">
+        </div>
+      </div>
+    </section>
+
+    <!-- Cerita cokelat → kotak hadiah: satu video mengikuti scroll + panel pesan -->
+    <section class="gift" id="gift" aria-label="From the perfect snap to the Signature Gift Box">
+      <div class="gift__sticky">
+        <canvas class="gift__canvas" id="giftCanvas" aria-hidden="true"></canvas>
+        <div class="gift__shade" aria-hidden="true"></div>
+
+        <h2 class="crack__title" data-from="0" data-to="0.24">The Good Stuff</h2>
+        <p class="crack__intro" data-from="0.03" data-to="0.24">Every bar starts with a perfect snap.</p>
+
+        <div class="crack__label crack__label--l1" data-from="0.3" data-to="0.58">
+          <span class="crack__dot"></span><span class="crack__line"></span><span class="crack__pill">Roasted Pistachio Filling</span>
+        </div>
+        <div class="crack__label crack__label--l2" data-from="0.35" data-to="0.58">
+          <span class="crack__dot"></span><span class="crack__line"></span><span class="crack__pill">70% Dark Chocolate</span>
+        </div>
+        <div class="crack__label crack__label--r1" data-from="0.4" data-to="0.58">
+          <span class="crack__dot"></span><span class="crack__line"></span><span class="crack__pill">Silky Smooth Shell</span>
+        </div>
+
+        <p class="crack__wrap story__wrap" data-from="0.59" data-to="0.7">…then wrapped in <em>midnight blue</em></p>
+
+        <aside class="gift__panel" data-from="0.86" data-to="1.01">
+          <p class="eyebrow eyebrow--light">Limited Gift Edition</p>
+          <h3>Sandicious Signature Gift Box</h3>
+          <p class="gift__meta">12 pistachio-filled bars · Satin ribbon · Gift card</p>
+          <p class="gift__desc">Our pistachio dark chocolate, hand-packed in a midnight blue box with a silver stag seal. Made for the people you love.</p>
+          <p class="gift__price">Rp 250.000</p>
+          <div class="gift__qty">
+            <span>Quantity</span>
+            <div class="qty">
+              <button type="button" data-qty="-1" aria-label="Decrease quantity">−</button>
+              <output id="giftQty" aria-live="polite">1</output>
+              <button type="button" data-qty="1" aria-label="Increase quantity">+</button>
+            </div>
+          </div>
+          <a href="#" class="btn btn--gold gift__order" id="giftOrder" data-wa data-product="Signature Gift Box">Order via WhatsApp</a>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Produk -->
+    <section class="products" id="products">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow">Our Collection</p>
+          <h2>Four Ways to Fall in Love</h2>
+        </header>
+
+        <div class="product-grid">
+          <article class="card reveal" style="--wrap:#2b1a12; --wrap-ink:#d4b06a;">
+            <div class="card__visual">
+              <div class="bar"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+                <div class="bar__wrap"><span class="bar__brand">SANDICIOUS</span><span class="bar__flavor">Dark 70%</span></div>
+              </div>
+            </div>
+            <h3>Dark 70%</h3>
+            <p>Deep, bold, and gently fruity with a long finish.</p>
+            <div class="card__foot">
+              <span class="price">Rp 65.000</span>
+              <a href="#" class="btn btn--small" data-wa data-product="Dark 70%">Order</a>
+            </div>
+          </article>
+
+          <article class="card reveal" style="--wrap:#e8d6b5; --wrap-ink:#3b2214;">
+            <div class="card__visual">
+              <div class="bar bar--milk"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+                <div class="bar__wrap"><span class="bar__brand">SANDICIOUS</span><span class="bar__flavor">Milk Velvet</span></div>
+              </div>
+            </div>
+            <h3>Milk Velvet</h3>
+            <p>Creamy, smooth, and caramel-soft on the tongue.</p>
+            <div class="card__foot">
+              <span class="price">Rp 58.000</span>
+              <a href="#" class="btn btn--small" data-wa data-product="Milk Velvet">Order</a>
+            </div>
+          </article>
+
+          <article class="card reveal" style="--wrap:#7a4a2b; --wrap-ink:#f1e9da;">
+            <div class="card__visual">
+              <div class="bar"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+                <div class="bar__wrap"><span class="bar__brand">SANDICIOUS</span><span class="bar__flavor">Hazelnut Crunch</span></div>
+              </div>
+            </div>
+            <h3>Hazelnut Crunch</h3>
+            <p>Roasted hazelnuts folded into rich milk chocolate.</p>
+            <div class="card__foot">
+              <span class="price">Rp 68.000</span>
+              <a href="#" class="btn btn--small" data-wa data-product="Hazelnut Crunch">Order</a>
+            </div>
+          </article>
+
+          <article class="card reveal" style="--wrap:#c9a25a; --wrap-ink:#2b1a12;">
+            <div class="card__visual">
+              <div class="bar bar--milk"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+                <div class="bar__wrap"><span class="bar__brand">SANDICIOUS</span><span class="bar__flavor">Salted Caramel</span></div>
+              </div>
+            </div>
+            <h3>Salted Caramel</h3>
+            <p>Buttery caramel with a whisper of sea salt.</p>
+            <div class="card__foot">
+              <span class="price">Rp 68.000</span>
+              <a href="#" class="btn btn--small" data-wa data-product="Salted Caramel">Order</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Cerita -->
+    <section class="story" id="story">
+      <div class="container story__inner">
+        <div class="story__visual reveal">
+          <div class="story__circle"><img src="assets/story-closeup.jpg" alt="Close-up of the Sandicious logo embossed on a dark chocolate bar" width="900" height="900"></div>
+          <div class="story__badge"><strong>70%</strong><span>Fine Cocoa</span></div>
+        </div>
+        <div class="story__text reveal">
+          <p class="eyebrow">Our Story</p>
+          <h2>Crafted Slowly, Savored Deeply</h2>
+          <p>Sandicious began with a simple belief: great chocolate needs time. We source fine cocoa beans, roast them in small batches, and temper every bar by hand, so each piece melts the way chocolate should.</p>
+          <ul class="story__stats">
+            <li><strong>100%</strong><span>Cocoa butter</span></li>
+            <li><strong>0</strong><span>Palm oil</span></li>
+            <li><strong>48h</strong><span>Conching</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimoni -->
+    <section class="testimonials">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow">Kind Words</p>
+          <h2>Loved by Chocolate Lovers</h2>
+        </header>
+        <div class="quote-grid">
+          <figure class="quote reveal">
+            <blockquote>“The Dark 70% is unreal. Smooth, rich, and not too sweet. I ordered three more.”</blockquote>
+            <figcaption>— Rina, Jakarta</figcaption>
+          </figure>
+          <figure class="quote reveal">
+            <blockquote>“Perfect gift. The packaging looks so elegant, and ordering on WhatsApp was effortless.”</blockquote>
+            <figcaption>— Dimas, Bandung</figcaption>
+          </figure>
+          <figure class="quote reveal">
+            <blockquote>“Salted Caramel is my new weakness. It literally melts into magic.”</blockquote>
+            <figcaption>— Sarah, Surabaya</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta" id="contact">
+      <div class="container cta__inner reveal">
+        <p class="eyebrow eyebrow--light">Ready When You Are</p>
+        <h2>Taste the Magic</h2>
+        <p>Order directly through WhatsApp. We'll confirm your flavors, delivery, and gift wrapping in minutes.</p>
+        <a href="#" class="btn btn--gold" data-wa>Chat on WhatsApp</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div>
+        <a href="#top" class="logo logo--light">SANDICIOUS</a>
+        <p>Handcrafted premium chocolate.</p>
+      </div>
+      <div>
+        <h4>Visit</h4>
+        <p>Jl. Contoh No. 12<br>Jakarta, Indonesia</p>
+      </div>
+      <div>
+        <h4>Follow</h4>
+        <p><a href="#">Instagram</a> · <a href="#">TikTok</a></p>
+      </div>
+    </div>
+    <p class="footer__copy">© 2026 Sandicious. All rights reserved.</p>
+  </footer>
+
+  <!-- Tombol WhatsApp melayang -->
+  <a href="#" class="wa-float" data-wa aria-label="Order via WhatsApp">
+    <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.6-1.2A9 9 0 1 0 12 3z"/><path d="M9 8.5c0 3.5 2.5 6.5 6 6.8l1.2-1.4-1.8-1-1 .8c-1.2-.5-2.2-1.5-2.6-2.7l.8-1-1-1.8L9 8.5z" fill="currentColor" stroke="none"/></svg>
+  </a>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
