@@ -1,0 +1,9 @@
+# Alat & catatan lokal (tidak ikut repo)
+.agents/
+.claude/
+docs/
+bahan-video/
+skills-lock.json
+
+# File sistem
+.DS_Store
